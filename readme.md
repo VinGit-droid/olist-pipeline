@@ -55,7 +55,7 @@ project_root/
 
 ⚙️ Setup Instructions
 1. Clone the repository
-git clone https://github.com/<your-username>/olist-pipeline.git
+git clone https://github.com/VinGit-droid/olist-pipeline.git
 cd olist-pipeline
 
 2. Create a virtual environment
@@ -90,7 +90,7 @@ DATABASE_URL = "postgresql://postgres:<yourpassword>@localhost:5432/mytestdb"
 
 5. Prefect Setup
 Start Prefect Orion server:
-prefect orion start
+prefect server start
 
 Keep this terminal open.
 Then open a second terminal to run your pipeline manually once:
